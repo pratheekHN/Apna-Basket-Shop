@@ -1,0 +1,1 @@
+export function useOutSideClick<T extends HTMLElement>(callback: () => void) {}
